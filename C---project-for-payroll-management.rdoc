@@ -1,21 +1,8 @@
 Menu based C++ project source code for beginners. 
 Main source is [Payroll management project C++ source code](https://fahad-cprogramming.blogspot.com/2017/02/payroll-management-system-project-c.html)
 
-`#include<Windows.h>
-#include <iostream>
-#include <fstream>
-#include <process.h>
-#include <string.h>
-#include <stdlib.h>
-#include <stdio.h>
-#include <ctype.h>
-#include <conio.h>
-#include <time.h>
-#include <unistd.h>
-
-#include <dos.h>
-
-using namespace std;
+with all documentation.
+Below are the some important methods this code has
 
 void gotoxy(int x, int y)
 {
@@ -1506,4 +1493,4 @@ void main(void)
 {
  MENU menu;
  menu.MAIN_MENU();
-}`
+}}))
